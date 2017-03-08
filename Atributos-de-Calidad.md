@@ -3,7 +3,6 @@
 1. Autenticación.
 
  * [Escenario 1.1](Escenario-1.1)
- * [Escenario 1.2](Escenario-1.2)
 
 2. Disponibilidad.
 
