@@ -1,3 +1,4 @@
-Welcome to the HospitalDeLosAndes---Backend wiki!
+# Home
+## Welcome to the HospitalDeLosAndes---Backend wiki!
 
-En este espacio encontraran el SAD del proyecto.
+### Haga click [aquí](SAD) para ingresar al SAD del proyecto.
