@@ -15,6 +15,6 @@
 
 | Medida Esperada Respuesta |
 | ------------- |
-| El sistema debe implementa una verificación de pacientes asignados a el doctor, por ende solo los doctores que se encuentren asignados a un paciente pueden consultar el historial clínico del mismo, de esta manera se garantiza la confidencialidad de la información.| 
+| El sistema debe implementa una verificación de pacientes asignados a el doctor, por ende solo los doctores que se encuentren asignados a un paciente pueden consultar el historial clínico del mismo, de esta manera se garantiza la confidencialidad de la información en un 100%| 
 
 [Ir Atributos de calidad](Atributos de Calidad)
