@@ -1,6 +1,4 @@
-Atributos de Calidad.
-
-Desempeño.
+# Atributos de Calidad.
 
 1. Autenticación.
 
@@ -36,3 +34,8 @@ Desempeño.
 
  * [Escenario 7.1](Escenario-7.1)
  * [Escenario 7.2](Escenario-7.2)
+
+8. Desempeño.
+
+ * [Escenario 8.1](Escenario-8.1)
+ * [Escenario 8.2](Escenario-8.2)
