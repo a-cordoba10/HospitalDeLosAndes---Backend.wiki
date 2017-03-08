@@ -1,6 +1,5 @@
 # Casos de Uso
-![] (https://drive.google.com/file/d/0B0XU58t2Bx-FREVZYTN4REZBaEU/view?usp=sharing)
-![] (https://drive.google.com/file/d/0B0XU58t2Bx-FREVZYTN4REZBaEU/view)
+![] (https://github.com/a-cordoba10/HospitalDeLosAndes---Backend/blob/master/images/CasosDeUso.png?raw=true)
 
 
 [Ir a indice](SAD)
