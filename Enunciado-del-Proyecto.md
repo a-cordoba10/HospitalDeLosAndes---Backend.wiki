@@ -30,3 +30,4 @@ El hospital, se ha aliado con Thing Worx S.A.S. para darle a sus pacientes en re
 
 4. Cada paciente puede tener uno o más de un médico asignado en cualquier momento de su tratamiento y que cada una de las decisiones, sea tratamientos, exámenes o diagnósticos deben estar completamente documentados dentro de la historia clínica digital, la cual se utiliza como sustento para el pago y notificación de procedimientos con las EPS. 
  
+[Ir a indice](SAD)
