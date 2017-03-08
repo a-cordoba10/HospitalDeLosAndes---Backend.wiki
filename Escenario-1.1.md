@@ -1,36 +1,20 @@
 # Escenario  de prueba 1.1
 
 
-| Identificador | Prioridad |
-| ------------- |:------------:|
-| EC21 |  Alta|
+| Identificador | Prioridad | Atributo de Calidad |
+| ------------- | ------------- |:------------:|
+| EC11 |  Alta| Autenticación|
 
-| Atributo de Calidad |
-| ------------- |
-| Desempeño| 
-
-| Motivador Relacionado |
-| ------------- |
-| M2| 
-
-| Fuente |
-| ------------- |
-| Usuarios| 
-
-| Estímulo |
-| ------------- |
-| Buscar los posibles gustos de los amigos de los usuarios| 
-
-| Ambiente |
-| ------------- |
-| Normal | 
+| Fuente | Estímulo | Ambiente |
+| ------------- | ------------- | ------------- |
+| Medico especialista| Medico especialista para cambia los parámetros de un marcapasos.| Normal |  
 
 | Respuesta |
 | ------------- |
-| Se debe encontrar gustos relacionados con un usuario basados en la información de distintas redes sociales| 
+| Se debe autenticar el rol del medico, este debe ser especialista.| 
 
 | Medida Esperada Respuesta |
 | ------------- |
-| Se redujo en un 15% el tiempo de búsqueda del gustos de un usuario particular al incluir información de nuevas redes sociales| 
+| El sistema envía la nueva configuración de parámetros para el marcapasos al dispositivo móvil si el rol del medico es especialista| 
 
 [Ir Atributos de calidad](Atributos de Calidad)
