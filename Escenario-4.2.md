@@ -11,7 +11,7 @@
 
 | Respuesta |
 | ------------- |
-| El dispositivo móvil debe mostrar las gráficas de la forma mas simple y comprensible .| 
+| El dispositivo móvil debe mostrar las gráficas de una forma simple y comprensible con el uso de colores y marcadores para cada medida histórica.| 
 
 | Medida Esperada Respuesta |
 | ------------- |
