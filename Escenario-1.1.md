@@ -1,13 +1,13 @@
 # Escenario  de prueba 1.1
 
 
-| Identificador | Prioridad | Atributo de Calidad |
-| ------------- | ------------- |:------------:|
-| EC11 |  Alta| Autenticación|
+| Identificador | Prioridad | Atributo de Calidad | Fuente |
+|:-------------:|:-------------:|:------------:|:-------------:|
+| EC11 |  Alta| Autenticación| Medico especialista|
 
-| Fuente | Estímulo | Ambiente |
-| ------------- | ------------- | ------------- |
-| Medico especialista| Medico especialista para cambia los parámetros de un marcapasos.| Normal |  
+| Estímulo | Ambiente |
+| ------------- |:-------------:|
+| Medico especialista para cambia los parámetros de un marcapasos.| Normal |  
 
 | Respuesta |
 | ------------- |
