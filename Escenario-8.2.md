@@ -17,4 +17,4 @@
 | ------------- |
 | El sistema responder a la solicitud de emergencia en menos de 30 segundos, con la las acciones que debe tomar el paciente.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
