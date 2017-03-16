@@ -17,4 +17,4 @@
 | ------------- |
 | El sistema envía la nueva configuración de parámetros para el marcapasos al dispositivo móvil si el rol del medico es especialista| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
