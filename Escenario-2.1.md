@@ -17,4 +17,4 @@
 | ------------- |
 | El sistema debe responder el 99,8% de las consultas realizadas al día.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
