@@ -17,4 +17,4 @@
 | ------------- |
 | El sistema responde a la solicitud en menos de 5 segundo debido a la magnitud del historial clínico.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
