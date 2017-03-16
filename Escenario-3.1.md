@@ -17,4 +17,4 @@
 | ------------- |
 | El sistema debe resolver el 100% de los requerimientos de cambio de configuración del marcapasos de un paciente.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
