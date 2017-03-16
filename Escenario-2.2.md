@@ -17,4 +17,4 @@
 | ------------- |
 | El sistema debe realizar el 100% de las solicitudes de reconfiguración de marcapasos al día.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
