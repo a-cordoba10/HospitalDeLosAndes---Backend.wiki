@@ -17,4 +17,4 @@
 | ------------- |
 | El 100% de la información enviada  entre el sistema y el hospital debe estar encriptada.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
