@@ -17,4 +17,4 @@
 | ------------- |
 | El 100% de la información que se trasmite entre el dispositivo móvil y el sistema debe estar encriptada .| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
