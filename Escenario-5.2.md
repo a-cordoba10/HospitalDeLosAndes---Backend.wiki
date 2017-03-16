@@ -17,4 +17,4 @@
 | ------------- |
 | Se espera que al menos 1000 envíos de información al sistema sean concretados y se obtenga respuesta del sistema en menos de 20 segundos.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
