@@ -17,4 +17,4 @@
 | ------------- |
 | El paciente entiende las gráficas mostradas en el dispositivo móvil en menos de 4 segundos.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
