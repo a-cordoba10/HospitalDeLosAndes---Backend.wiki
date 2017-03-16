@@ -16,5 +16,4 @@
 | Medida Esperada Respuesta |
 | ------------- |
 | Se espera que al menos 400 solicitudes de emergencia sean concretadas y se obtenga respuesta del servicio medico en menos de 4 minutos.| 
-
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
