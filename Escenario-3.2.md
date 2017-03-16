@@ -17,4 +17,4 @@
 | ------------- |
 | Se espera que el intercambio de información entre el servicio medico y el dispositivo móvil se  de el 99% de los intentos realizados al año.| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
