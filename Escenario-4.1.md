@@ -17,4 +17,4 @@
 | ------------- |
 | El encargado del servicio medico es capas de ubicar el paciente en el mapa en menos de 2 segundos, en el 98% de las emergencias reportadas| 
 
-[Ir Atributos de calidad](Atributos de Calidad)
+[[Ir Atributos de calidad|Atributos de Calidad]]
